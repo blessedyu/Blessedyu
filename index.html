@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blessed Fabrika</title>
+    
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Ishlarni hisoblash</h2>
+        <input type="text" id="barcode" placeholder="Shtrix kodni o'qing">
+        <input type="text" id="model" placeholder="Model nomi">
+        <input type="text" id="operation" placeholder="Operatsiya">
+        <input type="number" id="quantity" placeholder="Soni">
+        <button onclick="saveWork()">Saqlash</button>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
